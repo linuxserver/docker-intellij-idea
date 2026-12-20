@@ -588,7 +588,7 @@ markdown                                       10.0.0                           
 markdown                                       UNKNOWN                                    java-archive                    
 markdown-math                                  10.0.0                                     npm                             
 matcher                                        2.0.8 2003-12-28 11:00:13                  java-archive                    
-mate-desktop                                   1.28.2-3                                   alpm                            
+mate-desktop                                   1.28.3-1                                   alpm                            
 maven-artifact                                 3.8.8                                      java-archive                    
 maven-artifact                                 3.9.16                                     java-archive                    
 maven-builder-support                          3.8.8                                      java-archive                    
