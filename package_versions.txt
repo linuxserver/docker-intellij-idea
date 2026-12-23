@@ -194,7 +194,7 @@ fsharp                                         10.0.0                           
 fuse-common                                    3.18.3-1                                   alpm                            
 fuse-overlayfs                                 1.18-1                                     alpm                            
 fuse3                                          3.18.3-1                                   alpm                            
-gawk                                           5.4.1-1                                    alpm                            
+gawk                                           5.4.2-1                                    alpm                            
 gcc-libs                                       16.2.1+r23+gd564253eb6c8-1                 alpm                            
 gcr-4                                          4.4.1-1                                    alpm                            
 gdbm                                           1.26-2                                     alpm                            
@@ -252,7 +252,7 @@ html                                           10.0.0                           
 htop                                           3.5.3-1                                    alpm                            
 httpclient                                     4.5.14                                     java-archive  (+1 duplicate)    
 httpcore                                       4.4.16                                     java-archive  (+1 duplicate)    
-hwdata                                         0.412-1                                    alpm                            
+hwdata                                         0.414-1                                    alpm                            
 iana-etc                                       20260617-1                                 alpm                            
 icu                                            78.3-1                                     alpm                            
 idea                                           UNKNOWN                                    java-archive                    
@@ -395,7 +395,7 @@ kotlin-test-testng                             2.4.10-release-377               
 kotlin-test-testng-sources                     UNKNOWN                                    java-archive                    
 kotlinx-coroutines-core-jvm                    UNKNOWN                                    java-archive                    
 kotlinx-serialization-compiler-plugin          2.4.10-release-377                         java-archive                    
-krb5                                           1.22.4-1                                   alpm                            
+krb5                                           1.22.5-1                                   alpm                            
 kryo                                           5.6.0                                      java-archive                    
 kryo5                                          5.6.0                                      java-archive                    
 l-smash                                        2.14.5-4                                   alpm                            
@@ -441,7 +441,7 @@ libdaemon                                      0.14-6                           
 libdatrie                                      0.2.14-1                                   alpm                            
 libdecor                                       0.2.5-1                                    alpm                            
 libdeflate                                     1.26-1                                     alpm                            
-libdisplay-info                                0.3.0-1                                    alpm                            
+libdisplay-info                                0.4.0-1                                    alpm                            
 libdrm                                         2.4.134-1                                  alpm                            
 libedit                                        20260512_3.1-1                             alpm                            
 libelf                                         0.197-1                                    alpm                            
@@ -477,13 +477,13 @@ libnet                                         2:1.3-2                          
 libnetfilter_conntrack                         1.1.1-1                                    alpm                            
 libnfnetlink                                   1.0.2-2                                    alpm                            
 libnftnl                                       1.3.2-1                                    alpm                            
-libnghttp2                                     1.71.0-1                                   alpm                            
-libnghttp3                                     1.19.0-1                                   alpm                            
-libngtcp2                                      1.26.0-2                                   alpm                            
+libnghttp2                                     1.72.0-1                                   alpm                            
+libnghttp3                                     1.20.0-1                                   alpm                            
+libngtcp2                                      1.27.0-1                                   alpm                            
 libnl                                          3.12.0-1                                   alpm                            
 libnotify                                      0.8.9-1                                    alpm                            
 libnsl                                         2.0.1-2                                    alpm                            
-libnvme                                        1.16.2-3                                   alpm                            
+libnvme                                        1.17-1                                     alpm                            
 libobjc                                        16.2.1+r23+gd564253eb6c8-1                 alpm                            
 libogg                                         1.3.6-1                                    alpm                            
 libp11-kit                                     0.26.6-1                                   alpm                            
@@ -559,9 +559,9 @@ libxt                                          1.3.1-1                          
 libxtst                                        1.2.6-1                                    alpm                            
 libxxf86vm                                     1.1.7-1                                    alpm                            
 linux                                          UNKNOWN                                    java-archive                    
-linux-api-headers                              7.3-1                                      alpm                            
+linux-api-headers                              7.4-1                                      alpm                            
 listenablefuture                               9999.0-empty-to-avoid-conflict-with-guava  java-archive                    
-llvm-libs                                      23.1.7-3                                   alpm                            
+llvm-libs                                      23.1.7-4                                   alpm                            
 lm_sensors                                     1:3.6.2-1                                  alpm                            
 lmdb                                           0.9.35-1                                   alpm                            
 log                                            10.0.0                                     npm                             
@@ -645,7 +645,7 @@ maven-shared-utils                             3.4.2                            
 maven-slf4j-provider                           3.9.16                                     java-archive                    
 md4c                                           0.6.0-2                                    alpm                            
 mdadm                                          4.6-2                                      alpm                            
-mesa                                           1:26.3.2-1                                 alpm                            
+mesa                                           1:26.3.2-2                                 alpm                            
 metadata                                       2.4.21-RC                                  java-archive                    
 minlog                                         1.3.1                                      java-archive                    
 mpdecimal                                      4.0.1-3                                    alpm                            
@@ -701,7 +701,7 @@ perl                                           10.0.0                           
 perl                                           5.44.0-1                                   alpm                            
 perl-error                                     0.17032-1                                  alpm                            
 perl-mailtools                                 2.22-3                                     alpm                            
-perl-timedate                                  2.39-1                                     alpm                            
+perl-timedate                                  2.40-1                                     alpm                            
 pgp                                            1.86                                       java-archive                    
 php                                            10.0.0                                     npm                             
 pinentry                                       1.3.3-1                                    alpm                            
@@ -792,8 +792,8 @@ streamex                                       0.8.4                            
 sudo                                           1.9.17.p2-7                                alpm                            
 swift                                          10.0.0                                     npm                             
 swing                                          UNKNOWN                                    java-archive  (+2 duplicates)   
-systemd                                        262.2-1                                    alpm                            
-systemd-libs                                   262.2-1                                    alpm                            
+systemd                                        262.3-1                                    alpm                            
+systemd-libs                                   262.3-1                                    alpm                            
 tar                                            1.35-5                                     alpm                            
 terminal-completion-spec                       UNKNOWN                                    java-archive                    
 terraform                                      2.39.2                                     npm                             
@@ -828,9 +828,9 @@ vscode-mdx                                     1.8.17                           
 vte-common                                     0.84.3-1                                   alpm                            
 vte3                                           0.84.3-1                                   alpm                            
 vulkan-icd-loader                              1.4.370.0-1                                alpm                            
-vulkan-intel                                   1:26.3.2-1                                 alpm                            
-vulkan-mesa-implicit-layers                    1:26.3.2-1                                 alpm                            
-vulkan-radeon                                  1:26.3.2-1                                 alpm                            
+vulkan-intel                                   1:26.3.2-2                                 alpm                            
+vulkan-mesa-implicit-layers                    1:26.3.2-2                                 alpm                            
+vulkan-radeon                                  1:26.3.2-2                                 alpm                            
 vulkan-tools                                   1.4.370.0-1                                alpm                            
 wagon-file                                     3.5.3                                      java-archive                    
 wagon-http                                     3.5.3                                      java-archive  (+1 duplicate)    
